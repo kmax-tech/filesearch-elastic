@@ -1,0 +1,1 @@
+is intended to use elasticsearch as a backend for searching through notes and documents, results can be displayed in the browser

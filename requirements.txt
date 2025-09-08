@@ -1,0 +1,9 @@
+elasticsearch
+fastapi
+python-dotenv
+pypdf
+pytest
+pytest-asyncio
+aiohttp
+httpx
+uvicorn
